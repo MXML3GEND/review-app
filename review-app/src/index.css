@@ -1,0 +1,212 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ruda";
+  src: url("./assets/fonts/Ruda/static/Ruda-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind Vadodara";
+  src: url("./assets/fonts/Hind_Vadodara/HindVadodara-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind Vadodara";
+  src: url("./assets/fonts/Hind_Vadodara/HindVadodara-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind Vadodara";
+  src: url("./assets/fonts/Hind_Vadodara/HindVadodara-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind Vadodara";
+  src: url("./assets/fonts/Hind_Vadodara/HindVadodara-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind Vadodara";
+  src: url("./assets/fonts/Hind_Vadodara/HindVadodara-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Varela";
+  src: url("./assets/fonts/Varela/Varela-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --font-title: "Ruda", sans-serif;
+  --font-ui: "Hind Vadodara", sans-serif;
+  --font-body: "Varela", sans-serif;
+  --text-h1: 32px;
+  --text-h2: 24px;
+  --text-h3: 18px;
+  --text-body-lg: 16px;
+  --text-body: 14px;
+  --text-small: 12px;
+  --text-button: 14px;
+  --text-label: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --text: #111111;
+  --muted: #6b7280;
+  --border: rgba(29, 27, 23, 0.12);
+  --panel: #ffffff;
+  --focus: #111111;
+  --accent: #3c0000;
+  --success: #111111;
+  --warn: #3c0000;
+  --danger: #a84a3d;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+  font-family: var(--font-body);
+  color: #111111;
+  background: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  margin: 0;
+  color: var(--text);
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: var(--text-h2);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+h3 {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+button,
+label {
+  font-family: var(--font-ui);
+}
+
+button {
+  font-size: var(--text-button);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+label {
+  font-size: var(--text-label);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+p,
+li,
+input,
+select,
+textarea,
+small {
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  appearance: none;
+}
+
+a {
+  color: inherit;
+}
